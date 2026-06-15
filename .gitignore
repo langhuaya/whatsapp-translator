@@ -1,0 +1,5 @@
+dist/
+*.zip
+.gh-auth.*
+.DS_Store
+Thumbs.db

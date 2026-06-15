@@ -1,0 +1,126 @@
+/* WhatsApp Translator — Content Styles */
+
+/* ---- Translation bar below messages ---- */
+.wt-translation-bar {
+  margin-top: 3px;
+  padding: 3px 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #667781;
+  background: rgba(0, 0, 0, 0.03);
+  border-left: 2px solid #25D366;
+  border-radius: 0 4px 4px 0;
+  max-width: 85%;
+  word-break: break-word;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s;
+}
+
+.wt-translation-bar:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.wt-translation-bar .wt-lang-tag {
+  display: inline-block;
+  font-size: 10px;
+  padding: 0 4px;
+  margin-right: 4px;
+  background: #25D366;
+  color: #fff;
+  border-radius: 3px;
+  vertical-align: middle;
+  line-height: 16px;
+}
+
+.wt-translation-bar.wt-loading {
+  color: #999;
+  font-style: italic;
+}
+
+/* Dark mode support */
+[data-theme='dark'] .wt-translation-bar,
+.dark .wt-translation-bar {
+  color: #8696a0;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+[data-theme='dark'] .wt-translation-bar:hover,
+.dark .wt-translation-bar:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* ---- Translate-send button in input area ---- */
+.wt-send-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0 4px;
+  flex: 0 0 auto;
+  align-self: center;
+}
+
+.wt-send-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: #25D366;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  transition: background 0.15s, transform 0.1s;
+  flex-shrink: 0;
+}
+
+.wt-send-btn:hover {
+  background: #1da851;
+}
+
+.wt-send-en-btn {
+  background: #0b84ff;
+  font-size: 11px;
+}
+
+.wt-send-en-btn:hover {
+  background: #006fd6;
+}
+
+.wt-send-btn:active {
+  transform: scale(0.92);
+}
+
+.wt-send-btn.wt-translating {
+  background: #999;
+  cursor: not-allowed;
+  animation: wt-pulse 0.8s ease-in-out infinite;
+}
+
+@keyframes wt-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* ---- Tooltip ---- */
+.wt-tooltip {
+  position: absolute;
+  background: #333;
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 9999;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Translator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <h1>🌐 WhatsApp Translator</h1>
+    </header>
+
+    <section class="setting-group">
+      <label class="setting-row">
+        <span>启用翻译</span>
+        <input type="checkbox" id="enabled" checked>
+        <span class="toggle"></span>
+      </label>
+    </section>
+
+    <section class="setting-group">
+      <h2>翻译设置</h2>
+
+      <div class="setting-row">
+        <label for="targetLang">目标语言</label>
+        <select id="targetLang">
+          <option value="zh-CN">简体中文</option>
+          <option value="zh-TW">繁體中文</option>
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="pt">Português</option>
+          <option value="ru">Русский</option>
+          <option value="ar">العربية</option>
+          <option value="th">ไทย</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="id">Bahasa Indonesia</option>
+        </select>
+      </div>
+
+      <label class="setting-row">
+        <span>自动翻译收到的消息</span>
+        <input type="checkbox" id="autoTranslate" checked>
+        <span class="toggle"></span>
+      </label>
+
+      <label class="setting-row">
+        <span>显示输入框翻译按钮</span>
+        <input type="checkbox" id="translateSend" checked>
+        <span class="toggle"></span>
+      </label>
+
+      <div class="setting-row" id="sendTargetLangRow">
+        <label for="sendTargetLang">输入框翻译语言</label>
+        <select id="sendTargetLang">
+          <option value="en">English</option>
+          <option value="zh-CN">简体中文</option>
+          <option value="zh-TW">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="pt">Português</option>
+          <option value="ru">Русский</option>
+          <option value="ar">العربية</option>
+          <option value="th">ไทย</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="id">Bahasa Indonesia</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="setting-group">
+      <h2>快捷键</h2>
+      <div class="shortcut-info">
+        <kbd>Ctrl+Enter</kbd> <span>翻译输入框内容</span>
+      </div>
+    </section>
+
+    <footer class="popup-footer">
+      <button id="saveBtn" class="btn-primary">保存设置</button>
+      <span id="status" class="status-msg"></span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
